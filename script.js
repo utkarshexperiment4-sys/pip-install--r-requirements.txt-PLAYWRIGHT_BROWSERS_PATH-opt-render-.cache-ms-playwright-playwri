@@ -6,7 +6,7 @@ const CONFIG = {
     AI_URL: "https://utkarshexperiment4-sys.github.io/UTKFORCEAI-/", 
     
     // अपनी UPI ID यहाँ डालें
-    UPI_ID: "YOUR_UPI_ID_HERE@bank" 
+    UPI_ID: "utkarsh55@fam" 
 };
 // ==========================================
 
